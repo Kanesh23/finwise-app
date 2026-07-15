@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "FinWise",
+    "slug": "finwise-personal-finance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0F1229"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.finwise.app"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.finwise.app"
+    }
+  }
+}
